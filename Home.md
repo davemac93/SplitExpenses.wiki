@@ -1,0 +1,3 @@
+Welcome to the SplitExpenses wiki!
+Main purpouse of our aplication is to split payments between people. Users will be albe to create events/acctivitis where they can invite other peopleto split the payemnts, between them. Each of the member will be able to add expenses and divide it to event's members. Aplication will calculate the balance of you own account. On the account balance you will be able to see how much do you own or owned to the other event members. Before you can access aplication features you need to create account. 
+Our aplication will be usefull for friends, gruops, partners and families
